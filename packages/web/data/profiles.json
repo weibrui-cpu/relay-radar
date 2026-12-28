@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "calibratedAt": "2026-12-21T10:37:47.708Z",
+  "calibratedAt": "2026-12-28T11:33:47.899Z",
   "tool": "relay-radar/calibrate",
   "sampleSize": 100,
   "dryRun": false,
